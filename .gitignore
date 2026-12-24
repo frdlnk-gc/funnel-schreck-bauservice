@@ -1,0 +1,17 @@
+raw/
+creatives-out/
+bilder/
+img/*-hd.jpg
+vorlagen*.json
+*-creative.json
+copies*.json
+Icon
+.DS_Store
+Icon?
+roh/
+img/foto-hd-*
+*-creatives.json
+img/portal/*
+!img/portal/lp-*
+portal-bilder.json
+artikel.py

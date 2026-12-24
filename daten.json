@@ -1,0 +1,149 @@
+{
+ "firma": "M. Schreck Bauservice",
+ "firma_genitiv": "von M. Schreck Bauservice",
+ "stelle": "Facharbeiter GaLaBau (m/w/d)",
+ "ort": "Wolnzach",
+ "plz": "85283",
+ "branche": "galabau",
+ "stelle_id": 1583,
+ "farbe_primary": "#9D0013",
+ "farbe_secondary": "#4A4A4A",
+ "region_badge": "Wolnzach & Umgebung",
+ "benefit_top": "30 Tage Urlaub & übertarifliche Bezahlung",
+ "benefits": [
+  "30 Tage Urlaub",
+  "Übertarifliche Bezahlung & Weihnachtsgeld",
+  "Unbefristeter Arbeitsvertrag in Vollzeit",
+  "Keine Montageeinsätze mit Übernachtung, regionale Baustellen",
+  "Wohnraum-Angebot (kostenlos oder entgeltlich)",
+  "Kostenübernahme für den Anhängerführerschein",
+  "Hochwertige Arbeitskleidung",
+  "Junges Team, flache Hierarchien & strukturierte Abläufe",
+  "Freundliches Arbeitsklima & regelmäßige Firmenfeiern"
+ ],
+ "aufgaben": [
+  "Du wickelst kleinere Bauprojekte eigenständig ab, von der Einmessung bis zur betonierfertigen Übergabe",
+  "Du erstellst Fundamente, u. a. für Wärmepumpen",
+  "Du organisierst deine Baustelle selbstständig",
+  "Mit der Zeit leitest du einen Mitarbeiter an und übernimmst Berichterstattung und Dokumentation"
+ ],
+ "anforderung": "Eine abgeschlossene Ausbildung als Landschaftsgärtner, Straßenbauer, Maurer oder Zimmerer (m/w/d) ist gerne gesehen, aber kein Muss. Wichtig sind Erfahrung und Motivation, kleine Bauprojekte eigenverantwortlich abzuwickeln, Vorarbeiter-Qualitäten bzw. ein guter Geselle (m/w/d), der gerne Verantwortung übernimmt, eine selbstständige, zuverlässige Arbeitsweise, gute Deutschkenntnisse und ein Führerschein Klasse B, idealerweise BE.",
+ "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
+ "fachrichtungen": [
+  {
+   "label": "Landschaftsgärtner",
+   "icon": "🌳",
+   "qualifikationen": [
+    {
+     "label": "Geselle / Facharbeiter",
+     "icon": "🏅"
+    },
+    {
+     "label": "Vorarbeiter-Erfahrung",
+     "icon": "👷"
+    },
+    {
+     "label": "Noch wenig Berufserfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Straßenbauer",
+   "icon": "🛣️",
+   "qualifikationen": [
+    {
+     "label": "Geselle / Facharbeiter",
+     "icon": "🏅"
+    },
+    {
+     "label": "Vorarbeiter-Erfahrung",
+     "icon": "👷"
+    },
+    {
+     "label": "Noch wenig Berufserfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Maurer / Zimmerer",
+   "icon": "🧱",
+   "qualifikationen": [
+    {
+     "label": "Geselle / Facharbeiter",
+     "icon": "🏅"
+    },
+    {
+     "label": "Vorarbeiter-Erfahrung",
+     "icon": "👷"
+    },
+    {
+     "label": "Noch wenig Berufserfahrung",
+     "icon": "🌱"
+    }
+   ]
+  },
+  {
+   "label": "Quereinstieg / anderer Bereich",
+   "icon": "🔄",
+   "qualifikationen": [
+    {
+     "label": "Viel Erfahrung auf dem Bau",
+     "icon": "💪"
+    },
+    {
+     "label": "Etwas Erfahrung auf dem Bau",
+     "icon": "🦺"
+    },
+    {
+     "label": "Noch keine Erfahrung auf dem Bau",
+     "icon": "🌱"
+    }
+   ]
+  }
+ ],
+ "fuehrerschein_optionen": [
+  {
+   "label": "Ja, B und BE",
+   "icon": "🚚"
+  },
+  {
+   "label": "Ja, Klasse B",
+   "icon": "🚗"
+  },
+  {
+   "label": "Nein",
+   "icon": "❌"
+  }
+ ],
+ "ueber": {
+  "fakten": [
+   {
+    "zahl": "2022",
+    "label": "gegründet"
+   },
+   {
+    "zahl": "30",
+    "label": "Tage Urlaub"
+   }
+  ],
+  "text": "M. Schreck Bauservice aus Wolnzach wickelt Bauprojekte auf regionalen Baustellen ab, u. a. Fundamente für Wärmepumpen. Dich erwartet ein kleines Team mit kurzen Wegen, moderner Ausstattung und einer überdurchschnittlichen Bezahlung. Wichtig ist nicht der perfekte Lebenslauf, sondern dass du motiviert bist und mitdenkst."
+ },
+ "kunde_tab": "167 M. Schreck Bauservice",
+ "quelle": "https://schreck-bauservice.green-careers.de",
+ "logo": "logo.png",
+ "hero_bild": "img/portal/lp-hero-fuhrpark.jpg",
+ "bilder": [
+  "img/portal/lp-04-team-maschinen.jpg",
+  "img/portal/lp-01-team-pritsche.jpg",
+  "img/portal/lp-02-team-halle.jpg"
+ ],
+ "karte": {
+  "bild": "img/karte.jpg",
+  "label": "Wolnzach (85283)"
+ },
+ "meta_geo": [
+  "Josef-Reindl-Straße 14a, 85283 Wolnzach"
+ ]
+}
