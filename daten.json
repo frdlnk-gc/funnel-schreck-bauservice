@@ -25,7 +25,7 @@
   "Du wickelst kleinere Bauprojekte eigenständig ab, von der Einmessung bis zur betonierfertigen Übergabe",
   "Du erstellst Fundamente, u. a. für Wärmepumpen",
   "Du organisierst deine Baustelle selbstständig",
-  "Mit der Zeit leitest du einen Mitarbeiter an und übernimmst Berichterstattung und Dokumentation"
+  "Mit der Zeit leitest du einen Mitarbeitenden an und übernimmst Berichterstattung und Dokumentation"
  ],
  "anforderung": "Eine abgeschlossene Ausbildung als Landschaftsgärtner, Straßenbauer, Maurer oder Zimmerer (m/w/d) ist gerne gesehen, aber kein Muss. Wichtig sind Erfahrung und Motivation, kleine Bauprojekte eigenverantwortlich abzuwickeln, Vorarbeiter-Qualitäten bzw. ein guter Geselle (m/w/d), der gerne Verantwortung übernimmt, eine selbstständige, zuverlässige Arbeitsweise, gute Deutschkenntnisse und ein Führerschein Klasse B, idealerweise BE.",
  "fachrichtungen_frage": "Was ist dein beruflicher Hintergrund?",
@@ -36,7 +36,8 @@
    "qualifikationen": [
     {
      "label": "Geselle / Facharbeiter",
-     "icon": "🏅"
+     "icon": "🏅",
+     "anzeige": "Geselle / Facharbeiter (m/w/d)"
     },
     {
      "label": "Vorarbeiter-Erfahrung",
@@ -46,7 +47,8 @@
      "label": "Noch wenig Berufserfahrung",
      "icon": "🌱"
     }
-   ]
+   ],
+   "anzeige": "Landschaftsgärtner (m/w/d)"
   },
   {
    "label": "Straßenbauer",
@@ -54,7 +56,8 @@
    "qualifikationen": [
     {
      "label": "Geselle / Facharbeiter",
-     "icon": "🏅"
+     "icon": "🏅",
+     "anzeige": "Geselle / Facharbeiter (m/w/d)"
     },
     {
      "label": "Vorarbeiter-Erfahrung",
@@ -64,7 +67,8 @@
      "label": "Noch wenig Berufserfahrung",
      "icon": "🌱"
     }
-   ]
+   ],
+   "anzeige": "Straßenbauer (m/w/d)"
   },
   {
    "label": "Maurer / Zimmerer",
@@ -72,7 +76,8 @@
    "qualifikationen": [
     {
      "label": "Geselle / Facharbeiter",
-     "icon": "🏅"
+     "icon": "🏅",
+     "anzeige": "Geselle / Facharbeiter (m/w/d)"
     },
     {
      "label": "Vorarbeiter-Erfahrung",
@@ -82,7 +87,8 @@
      "label": "Noch wenig Berufserfahrung",
      "icon": "🌱"
     }
-   ]
+   ],
+   "anzeige": "Maurer / Zimmerer (m/w/d)"
   },
   {
    "label": "Quereinstieg / anderer Bereich",
